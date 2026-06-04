@@ -38,7 +38,7 @@ dataset — built as a CodeAlpha NLP portfolio project.
 ## Project Structure
 
 ```
-CodeAlpha\_Project-4\_sentiment analysis/
+CodeAlpha\_Project-3\_sentiment analysis/
 ├── data/
 │   ├── raw/
 │   │   ├── tweets.csv          ← downloaded on first run
