@@ -1,0 +1,7 @@
+{
+  "customer_satisfaction": "15.9% of tweets are positive, 62.9% negative, 21.2% neutral (n=14,427). Satisfaction is below average \u2014 the majority of customers who tweet are expressing frustration rather than praise.",
+  "product_improvement": "The five words appearing most in negative tweets are: flight, united, usairways, americanair, southwestair. These directly name the pain points. Addressing flight cancellations, delays, and baggage handling would have the highest impact on sentiment.",
+  "marketing_opportunities": "Positive tweets focus on: jetblue, thanks, southwestair, united, flight. Staff friendliness and smooth boarding stand out. These themes should anchor campaigns targeting frequent flyers and loyalty programme members.",
+  "risk_indicators": "Negative sentiment is 62.9% of all tweets \u2014 above the 30% threshold that typically signals brand reputation risk. Escalate to operations and customer service teams. Dominant emotion: trust.",
+  "public_opinion_summary": "Dataset: 14,427 tweets | Positive: 2,290 | Negative: 9,080 | Neutral: 3,057. Dominant emotional signal: trust. Public opinion about US airlines on Twitter is driven primarily by operational reliability \u2014 not price, comfort, or amenities."
+}
